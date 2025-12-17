@@ -1,0 +1,9 @@
+
+path: /content/dataset_new/dataset_new
+
+train: images/train
+val: images/val
+
+names:
+  0: Bileklik
+  1: Saat
